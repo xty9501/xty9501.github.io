@@ -10,16 +10,16 @@ redirect_from:
 Hello, my name is Mingze Xia(夏铭泽), I am pursuing a Ph.D. in Computer Science at [Oregon State University](https://www.uky.edu/){:target="_blank"}. My supervisor is Dr. [Xin Liang](https://lxaltria.github.io/){:target="_blank"}.
 
 
-I received my B.Math(Hons) in Statistics from the [University of Waterloo](https://uwaterloo.ca/math/){:target="_blank"} in 2017 and my Master’s degree in Data Science from [The University of Melbourne](https://www.unimelb.edu.au/){:target="_blank"} in 2019. Previously, I worked as a Research Fellow at [Duke Kunshan University](https://www.dukekunshan.edu.cn/){:target="_blank"} and as a Data Scientist at Huawei from 2020 to 2022. My research interests focus on lossy compression, deep learning, and data mining.
+I received my B.Math(Hons) in Statistics from the [University of Waterloo](https://uwaterloo.ca/math/){:target="_blank"} in 2017 and my Master’s degree in Data Science from [The University of Melbourne](https://www.unimelb.edu.au/){:target="_blank"} in 2019. Previously, I worked as a Research Fellow at [Duke Kunshan University](https://www.dukekunshan.edu.cn/){:target="_blank"} and as a Data Scientist at Huawei from 2020 to 2022. My research interests include data compression, agentic AI, data visualization, and world models.
 
-<strong>I am currently seeking internship opportunities for 2027 in both industry and academia.</strong>
+<strong>I am currently seeking academic positions.</strong>
 
 **Research Interests**
 
-- Lossy Compression
-- Deep Learning
-- Data Mining
+- Data Compression
+- Agentic AI
 - Data Visualization
+- World Models
 
 **Paper(s) Under Review**
 
