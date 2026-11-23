@@ -25,11 +25,11 @@ I received my B.Math(Hons) in Statistics from the [University of Waterloo](https
 
 - 1 * WSDM'27
 - 2 * ICLR'27
-- 1 * DCC'27
-- PPoPP'27  
+- 1 * PPoPP'27  
 
 Latest News
 ------
+11/2026: Our paper on 3D Gaussian Splatting (3DGS) compression was accepted to DCC'27!<br />
 11/2026: I was selected as a <b>2026 IEEE BigData Rising Star</b>!<br />
 09/2026: Our paper "EXaCTz: Guaranteed Extremum Graph and Contour Tree Preservation for Distributed and GPU-Parallel Lossy Compression" received the <b>IEEE VIS'26 Best Paper Award</b>!<br />
 07/2026: Our paper "EXaCTz: Guaranteed Extremum Graph and Contour Tree Preservation for Distributed and GPU-Parallel Lossy Compression" was accepted to IEEE Transactions on Visualization and Computer Graphics (Proc. IEEE VIS 2026)!   
