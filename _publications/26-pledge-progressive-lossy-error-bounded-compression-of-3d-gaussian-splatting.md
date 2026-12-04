@@ -1,6 +1,7 @@
 ---
 title: "PLEDGE: Progressive Lossy Error-Bounded Compression of 3D Gaussian Splatting"
 collection: publications
+plain_title: true
 permalink: /publication/2026/10/13-pledge-progressive-lossy-error-bounded-compression-of-3d-gaussian-splatting
 date: 2026-10-13
 venue: 'Data Compression Conference (DCC, accepted)'

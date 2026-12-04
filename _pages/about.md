@@ -23,9 +23,8 @@ I received my B.Math(Hons) in Statistics from the [University of Waterloo](https
 
 **Paper(s) Under Review**
 
-- 1 * WSDM'27
 - 2 * ICLR'27
-- 1 * PPoPP'27  
+- 2 * ICS'27
 
 Latest News
 ------
